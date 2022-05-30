@@ -7,7 +7,7 @@ PSGpower is work-in-progress software, so please remember to make sure that you 
 
 If you have ensured that you have correctly named .edf and .txt files for every participant you are trying to process, and if you have re-read this manual to ensure that you are following all other steps appropriately (including using the most up-to-date PSGpower), post a bug report in the #psgpower channel of the Somneuro Slack workspace with @afitzroy tagged. When you post, please provide a screenshot of the error message you are getting, along with as much information as you can provide regarding what steps lead you there.
 
-# Appendix D: Quality control
+# Appendix B: Quality control
 When using the ‘hilbertenv’ approach to extract amplitude envelopes, I recommend checking your data at four times during the processing stream:
 
 ## Step 1
@@ -19,7 +19,7 @@ Open the saved amplitude envelope .set files (e.g., “SRT108_delta.set”, “S
 ## Step 4
 Inspect the final channel-averaged envelope figures from _penvviewer.m. Do the envelopes “make sense” relative to the hypnograms? Does delta increase where it ought to? Does sigma decrease where it ought to? Do you notice any retained artifact (large transient spikes, envelope not laying flat on x-axis [persistent offset])? If so, consult Ahren on possible different artifact rejection approaches for your data, or try experimenting with the artifact threshold settings in PSGpower yourself to improve your outcomes.
 
-# Appendix E: Recommended “basic” workflow
+# Appendix C: Recommended “basic” workflow
 Every experiment is different, and every dataset requires unique consideration. However, some guidelines can be recommended for a “basic” pass through your data to understand what is going on in the microstructure. Here is my current set of recommendations (as of 2020-02-19) for how to best use the different options of PSGpower (and please share with me your other suggestions!):
 
 ## Get a sense of what frequencies are important in your data
