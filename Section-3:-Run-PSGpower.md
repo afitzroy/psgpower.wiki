@@ -498,6 +498,12 @@ ENVW_CollateOrLoadEnvelopes: In addition to passing the ‘toview’ structure o
 
 ENVW_PlotAndQuantify: Plots the envelopes to screen as a figure. Does not currently save the figure anywhere. Extracts statistics of multiple kinds, writes to a .csv file in ::DataDir::/EEG_GroupOutput/envelope/.
 
+# 4)	Step 3: Initialize frequency bands:
 
+![image](https://user-images.githubusercontent.com/6626048/171056524-e99e41b2-f951-4585-abba-394e8edc239b.png)
 
+# 5)	Step 4: Optional settings:
 
+![image](https://user-images.githubusercontent.com/6626048/171056549-82c36b95-3971-47a2-867e-91cef03bcadb.png)
+
+![image](https://user-images.githubusercontent.com/6626048/171056558-5927b7c1-5ae7-4d2d-b645-089c81855dc0.png)
