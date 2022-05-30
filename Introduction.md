@@ -1,4 +1,4 @@
-# Intro: What is PSGpower?
+# What is PSGpower?
 
 PSGpower is a MATLAB toolbox developed to import sleep PSG/EEG data recorded with multiple acquisition systems (CometPlus, Aura PSG, BrainVision MRplus, BrainVision LiveAmp, Embletta) and scored with a variety of software packages (TWin, Hume/SleepSMG, RemLogic), and then run those data through any of a series of processing workflows for different microstructure analyses. Processing workflows involve algorithms/tools from EEGLAB, Fieldtrip, and custom designed algorithms. PSGpower is written to be extensible, and new processing workflows can be (relatively) easily added that take advantage of the common data importing and preprocessing code.
 
