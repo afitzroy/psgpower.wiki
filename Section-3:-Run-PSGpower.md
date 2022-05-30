@@ -180,7 +180,8 @@ Figure 0.12 – Spectra (FieldTrip) output for a single subject, showing all sel
 
 <ALSO NEED FIGURE EXAMPLES FOR THE ISA AGGREGATED PLOT, THE TRUE GAV PLOT, AND WHATEVER CBPA OUTPUT IS ACTUALLY SAVED.>
 
-## Power (Hilbert): The Power (Hilbert) module extracts band-specific time-domain amplitude envelopes from your EEG data using the filter-Hilbert method, then performs channel-specific artifact detection and marking of the envelopes. For an introductory overview of the filter-Hilbert method in general, see the excellent “lecturelet” from Mike X. Cohen at https://mikexcohen.com/lecturelets/firfilter/firfilter.html. Mike’s videos are hands-down the best resource online for self-guided learning about EEG signal processing, and I would heartily recommend his videos on any topic you are interested in.
+## Power (Hilbert)
+The Power (Hilbert) module extracts band-specific time-domain amplitude envelopes from your EEG data using the filter-Hilbert method, then performs channel-specific artifact detection and marking of the envelopes. For an introductory overview of the filter-Hilbert method in general, see the excellent “lecturelet” from Mike X. Cohen at https://mikexcohen.com/lecturelets/firfilter/firfilter.html. Mike’s videos are hands-down the best resource online for self-guided learning about EEG signal processing, and I would heartily recommend his videos on any topic you are interested in.
 
 ![image](https://user-images.githubusercontent.com/6626048/171055913-fce32808-666b-420d-87c9-1e02cd5c283f.png)
 
