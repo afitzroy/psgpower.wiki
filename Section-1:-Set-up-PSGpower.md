@@ -1,7 +1,9 @@
 # Download necessary software (MATLAB, EEGLAB, ERPLAB).
 
 ## MATLAB
-Download MATLAB v2018a onto the computer you are using if you do not already have it. PSGpower_GUI is a MATLAB AppDesigner app, and therefore requires MATLAB v2018a or later to run. Because PSGpower is developed using v2018a, that is the recommended MATLAB version to use. You may be able to use newer versions, as AppDesigner apps are supposed to be forward compatible, but some MATLAB users have reported issues with forward compatibility of other AppDesigner software, so proceed with caution. Additionally, The Mathworks has a tendency to change things in new MATLAB versions in a way that breaks existing code, so if you choose to use a newer version than v2018a you may run into unanticipated issues.
+Download MATLAB v2018a onto the computer you are using if you do not already have it. PSGpower_GUI is a MATLAB AppDesigner app, and therefore requires MATLAB v2018a or later to run. Because PSGpower is developed using v2018a, that is the recommended MATLAB version to use. 
+
+You may be able to use newer versions, as AppDesigner apps are supposed to be forward compatible, but some MATLAB users have reported issues with forward compatibility of other AppDesigner software, so proceed with caution. Additionally, The Mathworks has a tendency to change things in new MATLAB versions in a way that breaks existing code, so if you choose to use a newer version than v2018a you may run into unanticipated issues.
 
 _SNL users: MATLAB is available to all UMass faculty, staff, and students for free. If you are associated with UMass you can visit Mathworks' UMass portal page (https://www.mathworks.com/academia/tah-portal/university-of-massachusetts-amherst-40702063.html) and log in with your UMass NetID and password to download the software instantly. Five-college students may also have free access to MATLAB through a campus agreement, and should contact their local IT department for guidance. Non-UMass SomneuroLab members with no means to freely download MATLAB on their own should contact their supervisor or the lab manager for further help._
 
