@@ -1,6 +1,8 @@
 # Preparing your data
 
-To use PSGpower, all of your EEG and stage notation data **must be stored in the same folder**, and all files for a single participant **must have exactly the same file name except for the extension** (e.g., {PSG101-2.vmrk, PSG101-2.vhdr, PSG101-2.eeg, PSG101-2.mat} for a single BrainVision participant scored in Hume). _(SNL users: The recommended approach is to create a folder on the IALS server [i.e., /SNL/{YourExperiment}/Data], and to copy/move the raw EEG and stage notation files for each subject into that folder.)_
+To use PSGpower, all of your EEG and stage notation data **must be stored in the same folder**, and all files for a single participant **must have exactly the same file name except for the extension** (e.g., {PSG101-2.vmrk, PSG101-2.vhdr, PSG101-2.eeg, PSG101-2.mat} for a single BrainVision participant scored in Hume). 
+
+_SNL users: The recommended approach is to create a folder on the IALS server [i.e., /SNL/{YourExperiment}/Data], and to copy/move the raw EEG and stage notation files for each subject into that folder._
 
 If the EEG file and stage notation file for a participant do not have **exactly** the same file name other than the extension, PSGpower will not be able to process that participant’s data. So, if participant PSG101’s EEG file is named PSG101-2.eeg, but their stage notation file is named PSG101-2_ABF.mat, PSGpower will exit with an error when attempting to process PSG101. This is the source of the majority of PSGpower errors, so if you are having issues processing your data this is the first thing (and the second, and the third…) you should check. 
 
