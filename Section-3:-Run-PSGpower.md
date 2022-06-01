@@ -608,9 +608,9 @@ The AvgMast option is self-explanatory, and re-references by subtracting the ave
 
 The ContraMast option identifies the side of the scalp by the electrode name, which requires your electrode names to match the general 10-20 conventions of "odd numbers on the left" and "even numbers on the right". All electrodes on the left side of the scalp are re-referenced by subtracting the right mastoid (M2), all electrodes on the right side of the scalp are re-referenced by subtracting the left mastoid (M1). For midline electrodes (i.e., those with labels ending in "z"), re-referencing alternates between using M1 and M2 based on ordinal position of the midline electrodes in the recording.
 
-The Custom option creates a dialog to choose the desired reference electrode(s), then re-references all electrodes by subtracting the average of the chosen electrode(s).
-
 **NOTE: The ContraMast option is currently only implemented for recordings with ≤ 20 EEG channels, and may malfunction if there are channels with names other than [10-20 locations, 'EOG', or 'CHIN']. This option is being rewritten and will be more flexible in the next bugfix release.**
+
+The Custom option creates a dialog to choose the desired reference electrode(s), then re-references all electrodes by subtracting the average of the chosen electrode(s).
 
 ![image](https://user-images.githubusercontent.com/6626048/171490789-f2ea92b7-4e8a-469a-99da-1b9cca07c409.png)
 
