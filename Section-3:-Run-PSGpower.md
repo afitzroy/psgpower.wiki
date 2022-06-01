@@ -585,7 +585,7 @@ To select which sleep stages to process, use the Sleep Stages checkboxes in the 
 
 The Step 3 panel is dynamic, and enables or restricts specific choices (or changes defaults) as different analysis modules are selected in Step 2. For example, selecting Power (Hilbert) in Step 2 allows the selection of any frequency band and sleep stage combinations, the input of custom frequency band limits, and the input of per-band artifact thresholds in Step 3. Selecting the related Envelope Viewer module in Step 2 however, enables the selection of frequency bands by name but restricts all bandwidth, sleep stage, and artifact threshold options in Step 3, because those aspects of the envelopes cannot be altered by Envelope Viewer after they are created by Power (Hilbert). As a more extreme example, selecting the Spindle Detection (Ferrarelli) module in Step 2 restricts all options in Step 3, because per the original algorithm that module is hardcoded to find spindles in NREM2+ in a specified sigma frequency band. The Step 3 panel updates to reflect this design when Spindle Detection (Ferrarelli) is chosen.
 
-![image](https://user-images.githubusercontent.com/6626048/171478060-2d92b28f-704d-4988-be93-3cfe5548ac6c.png)
+![image](https://user-images.githubusercontent.com/6626048/171499631-819c04f5-24a1-4206-a0ab-fc9364357a1f.png)
 
 _**Figure 29 - Step 3 panel when Power (Hilbert) is selected**_
 
