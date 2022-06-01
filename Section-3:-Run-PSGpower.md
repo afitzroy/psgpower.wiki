@@ -352,15 +352,16 @@ MATLAB code: length(Spindles(ch).spiStart)/ ((length(nremsamples)/EEG.srate)/60)
 ### Helper scripts
 A few rough but potentially helpful scripts for working with the _Spindles.mat output files created by the Spindle Detection (Ferrarelli) module are distributed with PSGpower, in the /helpertools/ subdirectory. These may at some point be integrated into the PSGpower GUI, but in the meantime, they are usable as standalone scripts. Three helper scripts are included:
 
-### _SpindleOnsetViewer.m_
+#### _SpindleOnsetViewer.m_
+#### SpindleOnsetViewer.m
 This script allows you to view the onsets of the Ferrarelli-autodetected spindles overlaid over the original EEG file, using EEGLAB’s waveform viewer tool (eegplot). You can choose which electrode’s autodetection to view.
 
-### _Spindle_Remover.m_
+#### _Spindle_Remover.m_
 This script can help you remove spindles from the saved output by their ordinal positions. So, if you have viewed the output of Spindle Detection (Ferrarelli) for a given participant recording and decided that the 4th, 32nd, and 51st spindles that were detected are actually not spindles (but were instead, e.g., spike artifacts), you can change the definition of the vector ‘kill’ in this script to: kill = [4, 32, 51]. To run this script, first load the appropriate _Spindles.mat file into the MATLAB workspace (you can drag and drop the .mat file directly into the Workspace panel of MATLAB), then edit the kill vector manually in the script, then run the script. The output of this script is a .csv file reporting the onset times, offset times, frequencies, and peak amplitudes for each spindle that you did not delete. This output .csv file is saved in the current MATLAB directory with the naming convention {PID]_[channel]_Spindles.csv. 
 
 **NOTE: This script does not adjust the density output measure to reflect the reduced number of spindles. But, given that it does not save a new _Spindles.mat file, and rather creates a new .csv output file with a limited number of dependent variables, this does not create errors.**
 
-### _PSGpower_bldrcollate_
+#### _PSGpower_bldrcollate_
 This script aggregates spindle measures across spindles within each channel, and saves the output to a .csv file suitable for basic statistical analyses. For each channel, spindle count and density are collated with the across-spindle means and standard deviations for spindle peak amplitude (maxAmp), frequency, normalized integrated amplitude (ISAs), and duration. The output is saved as a .csv file starting with ‘AutoSpindle_’.
 
 ## Envelope Viewer
