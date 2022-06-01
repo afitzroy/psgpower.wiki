@@ -1,6 +1,6 @@
 # Launch PSGpower
 
-Always start your work session by ensuring you have the most up-to-date version of PSGpower, using the instructions in Section 3. PSGpower is in active development, so using the most up-to-date version will ensure you have the most recent bug fixes and features. 
+Always start your work session by ensuring you have the most up-to-date version of PSGpower. PSGpower is in active development, so using the most up-to-date version will ensure you have the most recent bug fixes and features. 
 
 When PSGpower is up-to-date, open MATLAB and navigate to your local PSGpower folder using either the Current Folder pane or the Address bar (red arrows in Fig X). To launch PSGpower, you can either right-click “PSGpower_GUI.mlapp” in the Current Folder pane (highlighted in grey in Fig X) and choose Run from the pop-up context menu, or type PSGpower_GUI at the command prompt (the >> prompt in the Command Window pane) and hit Enter.
 
