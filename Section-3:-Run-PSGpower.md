@@ -12,9 +12,9 @@ When PSGpower is up-to-date, open MATLAB and navigate to your local PSGpower fol
 
 The PSGpower GUI is broken into four broad panels, representing four “Steps” in the analysis process. When you first launch PSGpower, only Step 1 (the top left panel) is visible. Use the Step 1 panel to tell PSGpower what experiment you are working on, and/or where your files are stored. 
 
-![image](https://user-images.githubusercontent.com/6626048/171054025-a902f3ca-450e-44d4-aa7e-7013e68bc114.png)
+If you have previously saved PSGpower run settings using the ‘Export PSGpower Parameters’ button, you can import them now (or at any later time) using the ‘Import PSGpower Parameters’ button. Parameters are also exported automatically as “::YourDataDirectory::/EEG_GroupOutput/logs/PSGpower Parameter Export_lastrun.mat” each time PSGpower is run (i.e., ‘Analyze’ is clicked), so even if you did not manually export them, you can import your last run settings to save time.
 
-**NOTE: If you have previously saved PSGpower run settings using the ‘Export PSGpower Parameters’ button, you can import them now (or at any later time) using the ‘Import PSGpower Parameters’ button. Parameters are also exported automatically as “::YourDataDirectory::/EEG_GroupOutput/logs/PSGpower Parameter Export_lastrun.mat” each time PSGpower is run (i.e., ‘Analyze’ is clicked), so even if you did not manually export them, you can import your last run settings to save time.**
+![image](https://user-images.githubusercontent.com/6626048/171054025-a902f3ca-450e-44d4-aa7e-7013e68bc114.png)
 
 ## Experiment name
 Many experiments conducted prior to Spring 2020 (i.e., pre-COVID) have settings for preprocessing and other experimental details hardcoded into PSGpower by Ahren. If you are analyzing data from one of these experiments you should choose it from the “Experiment name:” drop-down list (red arrow in Fig X). This will use Ahren’s code for preprocessing and experiment-/equipment-specific settings. Note that Ahren’s preprocessing code is transparent and readable in the /Settings Files/SomNeuroLab2020_Preproc_Settings.txt file distributed with PSGpower, if you want to review existing experiment-specific processing steps.
