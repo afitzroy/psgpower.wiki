@@ -55,7 +55,7 @@ No export to .edf is necessary for BrainVision data as long as the raw data are 
 
 If your data are not in that format, try to export them to that format using BV Analyzer. If you cannot, exporting to .edf may work but running PSGpower on this output is not guaranteed to be compatible, and could appear to work fine while actually introducing issues into your data.
 
-**REMINDER: You should always be loading your RAW data files into PSGpower. That is, the full bandwidth [.vhdr, .vmrk, .eeg] files exactly as they were recorded. Do NOT run PSGpower on copies of the data that have been processed for other reasons (e.g., filtered and submontaged for sleep scoring), unless you are absolutely sure you want to do that and you fully understand the ramifications.**
+**REMINDER: You should always be loading your RAW data files into PSGpower. That is, the full bandwidth [.vhdr, .vmrk, .eeg] files exactly as they were recorded. Do NOT run PSGpower on copies of the data that have been processed for other reasons (e.g., filtered and submontaged for sleep scoring), unless you are absolutely sure you want to do that.**
 
 ## Save sleep stage notation info in SleepSMG format 
 **NOTE: Hume seems to work well too, but be cautious and make sure to sanity check your data. If you run into odd issues using Hume-scored data please contact ahren.fitzroy@gmail.com to debug.**
