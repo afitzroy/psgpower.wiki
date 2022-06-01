@@ -21,7 +21,7 @@ Install MATLAB using the downloaded installer program and following the built-in
 ## Install EEGLAB/ERPLAB
 Extract the EEGLAB .zip file to an easy-to-find location on the computer (recommended location is /Documents/MATLAB/). Extract the ERPLAB .zip file to the ‘plugins’ subfolder of your EEGLAB directory (e.g., /Documents/MATLAB/eeglab13_6_5b/plugins/).
 
-## Add EEGLAB to the MATLAB path
+### Add EEGLAB to the MATLAB path
 Open MATLAB. Click the ‘Set Path’ button under the Home toolbar tab. Click the ‘Add Folder…’ button, then navigate to your EEGLAB directory (e.g., /Documents/MATLAB/eeglab13_6_5b/) and click ‘Select Folder’. Click ‘Save’ in the Set Path window to avoid having to take this step every time you launch MATLAB. Type ‘eeglab’ at the MATLAB command prompt (without the quotes), and press enter. If the path was edited correctly, the EEGLAB GUI will open.
 
 ## Install necessary EEGLAB plugins 
