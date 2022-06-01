@@ -614,7 +614,7 @@ The Custom option creates a dialog to choose the desired reference electrode(s),
 
 ![image](https://user-images.githubusercontent.com/6626048/171490789-f2ea92b7-4e8a-469a-99da-1b9cca07c409.png)
 
-Figure 31 - Overall PSGpower structure (adapted from Fitzroy & Spencer, submitted _SoftwareX_). Each participant’s data first undergoes the common preprocessing steps, indicated here with grey shading. The final two steps of common preprocessing (bandpass filtration and stage time restriction), and all module-specific data processing, are repeated for each frequency band requested in the PSGpower GUI. After all individual participants have been processed, any group-level processing or statistical comparisons included in the chosen analysis module are performed.
+_**Figure 31 - Overall PSGpower structure (adapted from Fitzroy & Spencer, submitted _SoftwareX_). Each participant’s data first undergoes the common preprocessing steps, indicated here with grey shading. The final two steps of common preprocessing (bandpass filtration and stage time restriction), and all module-specific data processing, are repeated for each frequency band requested in the PSGpower GUI. After all individual participants have been processed, any group-level processing or statistical comparisons included in the chosen analysis module are performed.**_
 
 ## Image mode
 You can use this radio button selection box to decide whether PSGpower automatically saves and closes all images ('Autoclose', good for batch processing), or pauses on each plotted image until the user closes it ('Pause', good for interactive data review). Note that some modules override this choice in PSGpower v1.0, but over time all modules should be brought into compliance with the user's selection here.
