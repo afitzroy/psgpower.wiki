@@ -52,60 +52,64 @@ Newer   high-density cap data (BrainVision MRplus) | MRI-SRT,   EMO-MRI
 </html>
 
 ## Add directory for analysis
-Click the “Add directory for analysis” button to open a folder selection window. In this window, navigate to the single directory containing all your EEG/PSG files (in [.edf] or [.vhdr/.vmrk/.eeg] format) and all your sleep staging notation files (in [.txt] or [.mat] format). Remember, these files must all be stored in a single directory (no subdirectories), and the EEG/PSG and staging notation file for a single participant must have EXACTLY the same name other than the file extension (see Figs X and Y). When you have navigated to the correct folder, click “Select Folder”.
+Click the “Add directory for analysis” button to open a folder selection window. In this window, navigate to the single directory containing all your EEG/PSG files (in [.edf] or [.vhdr/.vmrk/.eeg] format) and all your sleep staging notation files (in [.txt] or [.mat] format). Remember, these files must all be stored in a single directory (no subdirectories), and the EEG/PSG and staging notation file for a single participant must have EXACTLY the same name other than the file extension (see Figs 3 and 4). When you have navigated to the correct folder, click “Select Folder”.
 
-**Note: Ahren previously hardcoded the ability to read EEG/PSG and staging notation data from participant-specific subdirectories for a handful of studies (MRI-SRT, EMO-MRI, Storybook?). However, this approach is heavily specific on how the subdirectories are organized, so in the interest of broad compatibility PSGpower only officially supports the single directory (no subdirectories) data storage approach for new experiments (i.e., those using the “Custom” option). However, this option is clear in the PSGpower source code for the indicated studies, so if interested a future developer could expand this approach to be experiment-agnostic. Anyone interested in contributing to PSGpower development (now or in the future) should email ahren.fitzroy@gmail.com.**
+**NOTE: PSGpower previously hardcoded the ability to read EEG/PSG and staging notation data from participant-specific subdirectories for a handful of SNL studies. However, this approach is heavily specific on how the subdirectories are organized, so in the interest of broad compatibility PSGpower only officially supports the single directory (no subdirectories) data storage approach for new and external experiments (i.e., those using the “Custom” option). However, this option is clear in the PSGpower source code for the indicated studies, so if interested a future developer could expand this approach to be experiment-agnostic. Anyone interested in contributing to PSGpower development (now or in the future) should email ahren.fitzroy@gmail.com.**
 
 ![image](https://user-images.githubusercontent.com/6626048/171055240-dc41e18b-6a98-487b-b3e4-dd0c705513f3.png)
-Figure 0.3 - This will crash PSGpower, why? Highlight this block for the answer: [the staging .mat files all 
-include ‘_KGR’ in the filename, whereas the EEG files do not.]
+
+Figure 3 - This will crash PSGpower, why? Answer: The staging .mat files all include ‘_KGR’ in the filename, whereas the EEG files do not.
 
 ![image](https://user-images.githubusercontent.com/6626048/171055305-734d2575-4ab6-47f4-a124-c546f4c1d6fa.png)
-Figure 0.4 - This won't crash PSGpower, why? Highlight this block for the answer: [the staging .mat files have the same filenames as the EEG files, other than the file extensions, for all participants.]
 
-**Note 2: If the recordings in your dataset do not all share the same parameters, e.g. some datasets were collected using an Embletta system whereas others were collected with a LiveAmp system, PSGpower has experimental support for processing these data files in a single batch. To try this, you need to create a comma separated value (.csv) file in your data directory called “PID_Condition_Montage_Key.csv” that defines the mapping of recordings to parameter types. The information in this file has to follow a specific format; for an example (from the Emo_Storybook project), see the “PID_Condition_Montage_Key_Example.csv” file distributed with PSGpower in the /documentation/ subdirectory. Whichever labels (e.g., “CHILD_LIVEAMP”, “EMBLETTA”) you apply to your recordings in the Montage_Key.csv file, you can then refer to in your Preproc_Settings.txt file to engage in the appropriate preprocessing steps for each recording; see the Emo_Storybook section of SomNeuroLab2020_Preproc_Settings.txt for an example. The alternate approach is to run separate subbatches of your data comprised of only one set of recording parameters at a time (e.g., run a batch of all Embletta recordings, and another batch of all LiveAmp recordings).**
+Figure 4 - This will not crash PSGpower, why? Answer: The staging .mat files have the same filenames as the EEG files, other than the file extensions, for all participants.
+
+**NOTE: If the recordings in your dataset do not all share the same parameters, e.g. some datasets were collected using an Embletta system whereas others were collected with a LiveAmp system, PSGpower has rudimentary support for processing these data files in a single batch. To try this, you need to create a comma separated value (.csv) file in your data directory called “PID_Condition_Montage_Key.csv” that defines the mapping of recordings to parameter types. The information in this file has to follow a specific format; for an example, see the “Example_PID_Condition_Montage_Key.csv” file distributed with PSGpower in the /documentation/ subdirectory. Whichever labels (e.g., “CHILD_LIVEAMP”, “EMBLETTA”) you apply to your recordings in the PID_Condition_Montage_Key.csv file, you can then refer to in your Preproc_Settings.txt file to engage in the appropriate preprocessing steps for each recording. The alternate approach is to run separate subbatches of your data comprised of only one set of recording parameters at a time (e.g., run a batch of all Embletta recordings, and another batch of all LiveAmp recordings).**
 
 ## Sleep stage notation software
 After selecting your data directory, a new drop-down list will appear in the Step 1 panel allowing you to select which software you used for sleep stage notation. The options are SleepSMG/Hume, TWin, or RemLogic.
 
-<EDIT NEEDED: Add something about the method for dealing with different staging types across datasets, unless that option is completely unavailable- in which case emphasize that>
+**NOTE: If different scoring software was used for different recordings in your dataset, you can use the "PID_Condition_Montage_Key.csv" described above to indicate this as well. See the “Example_PID_Condition_Montage_Key.csv” file distributed with PSGpower in the /documentation/ subdirectory for an example of how to use different scoring software for different recordings.**
 
-<EDIT NEEDED: Add something about the experimental ‘None’ option, e.g., what does it do, what are the risks?>
+**NOTE 2: The "None" option in this dropdown box was implemented for a specific use case in which a researcher had not yet staged a recording, but wanted to visualize and quantify a delta envelope for the recording without regard to stage time. While this is not the intended use of PSGpower, this option is maintained for others who might have the same desire.**
 
 ## EEG Sampling Frequency
-Input the sampling rate of your EEG/PSG recordings when asked. If you are unsure of this, consult your project supervisor. If needed, you can enter a wrong value here and PSGpower will detect that it is wrong, determine and report the correct sampling rate from the data, and exit so you can try again. 
+Input the sampling rate of your EEG/PSG recordings when asked. If you are unsure of this, you can enter a wrong value here and PSGpower will detect that it is wrong during the common preprocessing, determine and report the correct sampling rate from the data, and exit so you can try again. 
 
-After you have entered your sampling frequency, hit enter to proceed. This will cause the file list to appear in Step 1 (red arrow in figure X), and also reveal the Step 2 panel. 
+After you have entered your sampling frequency, hit enter to proceed. This will cause the file list to appear in Step 1 (red arrow in Fig 5), and also reveal the Step 2 panel. 
 
 ![image](https://user-images.githubusercontent.com/6626048/171055395-e9b571fd-d713-4c49-9e5d-d8a564dad263.png)
 
-## Choose subset (optional)
-After you have selected a data directory, the file list will show the EEG/PSG file filename for each participant that was detected in that directory. In some cases you may not want to process all the data files that were detected, such as if a particular participant had a false start recording (e.g., SRTOT_03.vhdr), before their real session recording (e.g., SRTOT_03_02.vhdr). In this case, you can click the “Choose Subset” button to select only whatever subset of the detected data that you DO want to process. 
+Figure 5 - PSGpower GUI with fully populated Step 1
 
-After clicking “Choose Subset”, use the Ctrl and/or Shift keys to select whichever files you DO want to process in the file list, then click the “Update File List” button to confirm your choice (see Figures ? and ?). You can repeat this process as many times as desired. If you need to re-add data files after subsetting, you can start Step 1 over by clicking the “Add Directory for Analysis” button again. 
+## Choose subset (optional)
+After you have selected a data directory, the file list will show the EEG/PSG file filename for each participant that was detected in that directory. In some cases you may not want to process all the data files that were detected, such as if a particular participant had a false start recording (e.g., PSG103.vhdr), before their real session recording (e.g., PSG103_02.vhdr). In this case, you can click the “Choose Subset” button to select only whatever subset of the detected data that you DO want to process. 
+
+After clicking “Choose Subset”, use the Ctrl and/or Shift keys to select whichever files you DO want to process in the file list, then click the “Update File List” button to confirm your choice (see Figs 6, 7). You can repeat this process as many times as desired. If you need to re-add data files after subsetting, you can start Step 1 over by clicking the “Add Directory for Analysis” button again.
 
 ![image](https://user-images.githubusercontent.com/6626048/171055441-2db3a5f9-70fa-4ad3-a6df-35530b44bbf7.png)
 
-Figure 0.5 - Selecting a subset
+Figure 6 - Selecting a subset
 
 ![image](https://user-images.githubusercontent.com/6626048/171055465-764eb6f6-e3df-4ca3-926f-d22c58398b3b.png)
 
-Figure 0.6 - After subset selection
+Figure 7 - After subset selection
 
 # Step 2: Select signal processing approach
-After providing basic details about your experiment and where to find your data in Step 1, the Step 2 panel will appear (Fig X). The Step 2 panel allows you to choose one of the several analysis modules programmed in PSGpower using the Analysis Method dropdown list (Fig X, red arrow), and then set all of the parameters for that module in the Method tab that appears. The details of each Method, including the locations where output files are saved, are described below. 
+After providing basic details about your experiment and where to find your data in Step 1, the Step 2 panel will appear (Fig 8). The Step 2 panel allows you to choose one of the several analysis modules in PSGpower using the Analysis Method dropdown list (Fig 8, red arrow), and then set all of the parameters for that module in the tab that appears. The details of each Method, including the locations where output files are saved, are described below. 
  
 ![image](https://user-images.githubusercontent.com/6626048/171055490-dc794507-1e39-4867-ae2d-f13a46b34347.png)
 
-When you choose a Method from the drop-down list, it causes the Method-specific Parameters tab to appear, along with the Step 3 (Initial frequency band) and Step 4 (Optional settings) panels. When you change your Method selection in Step 2, it updates default settings in Steps 2 and 3.
+Figure 8 - Step 2
 
-NOTE: Sometimes this automatic GUI updating can cause error states in the GUI. If you have been clicking around different Method options a lot in one analysis session and PSGpower is running into errors, try restarting the GUI before running your next Method. If you notice a nonsensical result in the GUI at any time please let Ahren know ([ahren.fitzroy@gmail.com](mailto:ahren.fitzroy@gmail.com)), as he is correcting these issues as they are found.
+When you choose a module from the drop-down list, it causes the module-specific Parameters tab to appear, along with the Step 3 (Initial frequency band) and Step 4 (Optional settings) panels. When you change your module selection in Step 2, it updates default settings in Steps 2 and 3.
 
 ![image](https://user-images.githubusercontent.com/6626048/171055525-8e65f500-8d85-40ce-a050-a655c3ec9bf9.png)
-Figure 0.7 - Fully populated PSGpower window
+
+Figure 9 - Fully populated PSGpower window
 
 ## Hypnogram
- The Hypnogram module generates a basic hypnogram for each participant, briefly displays it on the screen, and saves it to disk as a .png image. You can choose whether or not to also include a (fully redundant) raster plot of sleep stages above the hypnogram. The raster stage plot is a linear hypnogram where each stage is shown as a block of color (Wake/Other = white; NREM1 = cyan; NREM2 = grey; NREM3 = blue; REM = green).
+The Hypnogram module generates a basic hypnogram for each participant, briefly displays it on the screen, and saves it to disk as a .png image. You can choose whether or not to also include a (fully redundant) raster plot of sleep stages above the hypnogram. The raster stage plot is a linear hypnogram where each stage is shown as a block of color (Wake/Other = white; NREM1 = cyan; NREM2 = grey; NREM3 = blue; REM = green).
 
 Output: The Hypnogram module saves each participant’s hypnogram as a separate .png file in ::YourDataDirectory::/EEG_GroupOutput/figs/Hypnogram.
 
