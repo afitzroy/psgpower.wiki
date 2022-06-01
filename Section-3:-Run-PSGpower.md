@@ -600,9 +600,9 @@ _**Figure 30 - Step 4 panel with all options visible**_
 ## Re-referencing
 Re-referencing the EEG data is an obligatory step in the PSGpower processing pipeline (see Fig 31 for an overview of PSGpower processing steps detailing obligatory vs. optional). You can choose to re-reference your data to the averaged mastoid ('AvgMast'), to the contralateral mastoid ('ContraMast'), or to any electrode or combination of electrodes that you select ('Custom'). The AvgMast and ContraMast options depend on your mastoid channels being named "M1" (left mastoid) and "M2" (right mastoid); if that is not the native format of your recordings, you can insert code into your Preprocessing_Settings.txt file that renames your mastoid channels to "M1" and "M2". Note that in the EEGLAB format PSGpower uses to store recordings during processing, the channel names are stored in EEG.chanlocs.labels. So if your mastoid channels are the 13th and 26th channels in your dataset, you could use the following code to rename them as part of your custom preprocessing:
 
-`EEG.chanlocs(13).labels = 'M1';
+`EEG.chanlocs(13).labels = 'M1';`
 
-EEG.chanlocs(26).labels = 'M2';`
+`EEG.chanlocs(26).labels = 'M2';`
 
 The AvgMast option is self-explanatory, and re-references by subtracting the average of your M1 and M2 channels from all electrodes, including M1 and M2. 
 
