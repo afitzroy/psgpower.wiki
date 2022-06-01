@@ -1,4 +1,4 @@
-# Download necessary software (MATLAB, EEGLAB, ERPLAB).
+# Download necessary external software
 
 ## MATLAB
 Download MATLAB v2018a onto the computer you are using if you do not already have it. PSGpower_GUI is a MATLAB AppDesigner app, and therefore requires MATLAB v2018a or later to run. Because PSGpower is developed using v2018a, that is the recommended MATLAB version to use. 
@@ -13,7 +13,7 @@ Download EEGLAB v13.6.5b from https://sccn.ucsd.edu/eeglab/index.php. Do NOT use
 ## ERPLAB
 Download ERPLAB v6.1.4 from https://github.com/lucklab/erplab/releases. PSGpower is developed using ERPLAB v6.1.4 and has known issues with ERPLAB v7.0.0, so using other versions is not recommended (though it may be possible if absolutely necessary, as all known issues with ERPLAB v7.0.0 have been accounted for in code).
 
-# Install and set up necessary software and plugins.
+# Install necessary external software
 
 ## Install MATLAB
 Install MATLAB using the downloaded installer program and following the built-in prompts. 
@@ -35,7 +35,7 @@ Open EEGLAB, then choose the ‘File -> Manage EEGLAB extensions -> Data process
 
 **Note: Some PSGpower workflows rely on FieldTrip functions not included in the Fieldtrip-lite plugin. These functions are distributed with PSGpower (in the /externals/ subdirectory), and no additional steps should be needed to install them. However, if you get error messages referring to missing files starting with “ft_” (e.g., “ft_chantype.m”), and you do not have any standalone versions of FieldTrip installed on your computer, you could try copying all files starting with “ft_” in the /PSGpower/externals/ directory to another location, then adding that location to your MATLAB path as described above for EEGLAB. If you do have a separate standalone FieldTrip installed on your MATLAB path and experience PSGpower errors, you may be able to solve the errors by starting a new MATLAB instance, removing all FieldTrip entries from your MATLAB path, saving the path, and restarting MATLAB.**
 
-# Download the latest version of PSGpower and associated helper programs.
+# Download and install PSGpower
 
 ## Install Git
 Install a Git client for your operating system. If you have never used Git before, "[GitHub Desktop](https://desktop.github.com/)" or “[Sourcetree](https://www.sourcetreeapp.com/)” would be recommended clients to start with. However, any Git client you are comfortable with will work fine.
