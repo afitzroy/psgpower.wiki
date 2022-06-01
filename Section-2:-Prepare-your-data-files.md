@@ -57,12 +57,11 @@ If your data are not in that format, try to export them to that format using BV 
 
 **REMINDER: You should always be loading your RAW data files into PSGpower. That is, the full bandwidth [.vhdr, .vmrk, .eeg] files exactly as they were recorded. Do NOT run PSGpower on copies of the data that have been processed for other reasons (e.g., filtered and submontaged for sleep scoring), unless you are absolutely sure you want to do that.**
 
-## Save sleep stage notation info in SleepSMG format 
-**NOTE: Hume seems to work well too, but be cautious and make sure to sanity check your data. If you run into odd issues using Hume-scored data please contact ahren.fitzroy@gmail.com to debug.**
-
+## Save sleep stage notation info in SleepSMG/Hume format 
 Make sure the .mat file containing stageData from SleepSMG/Hume is named the same as your .vhdr file and stored in the same folder. That means, if your .vhdr file is named “PSG101-2_Nap_v2_part6.vhdr” and it is stored in C:/science/experiment_name/PSG/, then your staging file needs to be named “PSG101-2_Nap_v2_part6.mat” and be stored in the same folder. If there is even the slightest difference between your EEG file name and the staging file name, PSGpower will fail when trying to run that subject. This is the most common source of PSGpower errors, so be careful!
 
 ALTERNATE APPROACH: If desired, you may be able to perform sleep scoring of BrainVision data using RemLogic. If you are able to get your BrainVision-format data imported correctly into RemLogic, you can stage your data there then export your stage notation files for use in PSGpower following the guidance in the next section.
+**NOTE: The import function was originally implemented for SleepSMG, but Hume seems to work well too. However, please be cautious and make sure to sanity check your data. If you run into odd issues using Hume-scored data please contact ahren.fitzroy@gmail.com to debug.**
  
 # If RemLogic (![image](https://user-images.githubusercontent.com/6626048/171051155-329a283c-1185-4028-9f2f-8b319b7217d9.png)) (e.g., Embletta) was used:
 
