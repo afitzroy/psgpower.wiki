@@ -44,7 +44,7 @@ Note that mistakes in this process are easy to make, but can be costly in terms 
 
 **NOTE: TWin’s Export to Microsoft Word function relies on an Office macro that is only compatible with Office 2007 and earlier.**
 
-_SNL users: If needed, the installer files for Office 2007 Professional can be found in /Y:/SNL/Business/Software/OfficePro2007. Alternatively, a VirtualBox format Virtual Machine (VM) has been created with TWin 4.5.3 and Office 2007 Professional installed on a 64-bit Windows 7 OS. This VM can be found at /SNL/Win7-64_TWin, and may be a more convenient way to get the esoteric software stack needed to export TWin notation files (especially if your computer is not running Windows)._
+_SNL users: If needed, the installer files for Office 2007 Professional can be found in /SNL/Business/Software/OfficePro2007. Alternatively, a VirtualBox format Virtual Machine (VM) has been created with TWin 4.5.3 and Office 2007 Professional installed on a 64-bit Windows 7 OS. This VM can be found at /SNL/Win7-64_TWin, and may be a more convenient way to get the esoteric software stack needed to export TWin notation files (especially if your computer is not running Windows)._
 
 **NOTE: PSGpower removes lines from the notation file prior to the first line containing one of {'Stage - W', 'Stage - R', 'Stage - N1', 'Stage - N2', 'Stage - N3', 'Stage - N4'}. Prior to 2018-09-12 it removed all lines prior to the first 'Stage - W'.**
 
