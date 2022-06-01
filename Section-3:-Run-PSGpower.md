@@ -6,7 +6,7 @@ When PSGpower is up-to-date, open MATLAB and navigate to your local PSGpower fol
 
 **Add PSGpower to the MATLAB path (optional):** Click the ‘Set Path’ button under the Home toolbar tab in MATLAB. Click the ‘Add Folder…’ button, then navigate to your PSGpower directory and click ‘Select Folder’. Click ‘Save’ in the Set Path window to avoid having to take this step every time you launch MATLAB. Type PSGpower_GUI at the MATLAB command prompt, and press enter. If the path was edited correctly, PSGpower will open.
 
-![image](https://user-images.githubusercontent.com/6626048/171053861-50e614ee-06b9-4f14-ab47-24dc5a24dd87.png)
+![image](https://user-images.githubusercontent.com/6626048/171438426-e97437ae-e1ca-49ff-a30c-2ba370cb23dd.png)
 
 # Step 1: Select your experiment and files
 
