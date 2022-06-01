@@ -8,7 +8,7 @@ When PSGpower is up-to-date, open MATLAB and navigate to your local PSGpower fol
 
 ![image](https://user-images.githubusercontent.com/6626048/171438426-e97437ae-e1ca-49ff-a30c-2ba370cb23dd.png)
 
-Figure 1 - MATLAB prior to launching PSGpower
+_**Figure 1 - MATLAB prior to launching PSGpower**_
 
 # Step 1: Select your experiment and files
 
@@ -18,7 +18,7 @@ If you have previously saved PSGpower run settings using the ‘Export PSGpower 
 
 ![image](https://user-images.githubusercontent.com/6626048/171054025-a902f3ca-450e-44d4-aa7e-7013e68bc114.png)
 
-Figure 2 - PSGpower when first launched
+_**Figure 2 - PSGpower when first launched**_
 
 ## Experiment name
 The "Experiment name:" drop-down list is intended only for users in the Somneuro Laboratory. All other users should choose the “Custom” entry in this list. The "Custom" entry allows you to create a custom preprocessing text file (loaded in Step 4) if there are channel operations or other manipulations you want to perform on your data. For example, adding in a flat channel to represent the recording reference electrode. The custom preprocessing text file is imported as raw MATLAB code and evaluated by PSGpower at runtime, so it can contain any data manipulation you want to perform.
@@ -58,11 +58,11 @@ Click the “Add directory for analysis” button to open a folder selection win
 
 ![image](https://user-images.githubusercontent.com/6626048/171055240-dc41e18b-6a98-487b-b3e4-dd0c705513f3.png)
 
-Figure 3 - This will crash PSGpower, why? Answer: The staging .mat files all include ‘_KGR’ in the filename, whereas the EEG files do not.
+_**Figure 3 - This will crash PSGpower, why? Answer: The staging .mat files all include ‘_KGR’ in the filename, whereas the EEG files do not.**_
 
 ![image](https://user-images.githubusercontent.com/6626048/171055305-734d2575-4ab6-47f4-a124-c546f4c1d6fa.png)
 
-Figure 4 - This will not crash PSGpower, why? Answer: The staging .mat files have the same filenames as the EEG files, other than the file extensions, for all participants.
+_**Figure 4 - This will not crash PSGpower, why? Answer: The staging .mat files have the same filenames as the EEG files, other than the file extensions, for all participants.**_
 
 **NOTE: If the recordings in your dataset do not all share the same parameters, e.g. some datasets were collected using an Embletta system whereas others were collected with a LiveAmp system, PSGpower has rudimentary support for processing these data files in a single batch. To try this, you need to create a comma separated value (.csv) file in your data directory called “PID_Condition_Montage_Key.csv” that defines the mapping of recordings to parameter types. The information in this file has to follow a specific format; for an example, see the “Example_PID_Condition_Montage_Key.csv” file distributed with PSGpower in the /documentation/ subdirectory. Whichever labels (e.g., “CHILD_LIVEAMP”, “EMBLETTA”) you apply to your recordings in the PID_Condition_Montage_Key.csv file, you can then refer to in your Preproc_Settings.txt file to engage in the appropriate preprocessing steps for each recording. The alternate approach is to run separate subbatches of your data comprised of only one set of recording parameters at a time (e.g., run a batch of all Embletta recordings, and another batch of all LiveAmp recordings).**
 
@@ -80,7 +80,7 @@ After you have entered your sampling frequency, hit enter to proceed. This will 
 
 ![image](https://user-images.githubusercontent.com/6626048/171055395-e9b571fd-d713-4c49-9e5d-d8a564dad263.png)
 
-Figure 5 - PSGpower GUI with fully populated Step 1
+_**Figure 5 - PSGpower GUI with fully populated Step 1**_
 
 ## Choose subset (optional)
 After you have selected a data directory, the file list will show the EEG/PSG file filename for each participant that was detected in that directory. In some cases you may not want to process all the data files that were detected, such as if a particular participant had a false start recording (e.g., PSG103.vhdr), before their real session recording (e.g., PSG103_02.vhdr). In this case, you can click the “Choose Subset” button to select only whatever subset of the detected data that you DO want to process. 
@@ -89,24 +89,24 @@ After clicking “Choose Subset”, use the Ctrl and/or Shift keys to select whi
 
 ![image](https://user-images.githubusercontent.com/6626048/171055441-2db3a5f9-70fa-4ad3-a6df-35530b44bbf7.png)
 
-Figure 6 - Selecting a subset
+_**Figure 6 - Selecting a subset**_
 
 ![image](https://user-images.githubusercontent.com/6626048/171055465-764eb6f6-e3df-4ca3-926f-d22c58398b3b.png)
 
-Figure 7 - After subset selection
+_**Figure 7 - After subset selection**_
 
 # Step 2: Select signal processing approach
 After providing basic details about your experiment and where to find your data in Step 1, the Step 2 panel will appear (Fig 8). The Step 2 panel allows you to choose one of the several analysis modules in PSGpower using the Analysis Method dropdown list (Fig 8, red arrow), and then set all of the parameters for that module in the tab that appears. The details of each Method, including the locations where output files are saved, are described below. 
  
 ![image](https://user-images.githubusercontent.com/6626048/171055490-dc794507-1e39-4867-ae2d-f13a46b34347.png)
 
-Figure 8 - Step 2
+_**Figure 8 - Step 2**_
 
 When you choose a module from the drop-down list, it causes the module-specific Parameters tab to appear, along with the Step 3 (Initial frequency band) and Step 4 (Optional settings) panels. When you change your module selection in Step 2, it updates default settings in Steps 2 and 3.
 
 ![image](https://user-images.githubusercontent.com/6626048/171055525-8e65f500-8d85-40ce-a050-a655c3ec9bf9.png)
 
-Figure 9 - Fully populated PSGpower window
+_**Figure 9 - Fully populated PSGpower window**_
 
 ## Hypnogram
 The Hypnogram module generates a basic hypnogram for each participant, briefly displays it on the screen, and saves it to disk as a .png image. You can choose whether or not to also include a (fully redundant) raster plot of sleep stages above the hypnogram. The raster stage plot is a linear hypnogram where each stage is shown as a block of color (Wake/Other = white; NREM1 = cyan; NREM2 = grey; NREM3 = blue; REM = green).
