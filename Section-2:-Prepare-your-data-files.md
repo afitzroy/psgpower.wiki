@@ -69,7 +69,7 @@ ALTERNATE APPROACH: If desired, you may be able to perform sleep scoring of Brai
 Please note that RemLogic EEG data and stage notation support is functional, but remains a work in progress. Take care to sanity check your results when working with RemLogic format data, and contact ahren.fitzroy@gmail.com if you find issues with this implementation. Thank you!
  
 ## Export the .ebm format PSG data to an .edf file
-Open your raw data file in RemLogic. Choose the menu option ‘File -> Export -> Generic data’ (I believe this is what it is called- the first option in the Export submenu is what you should use).
+Open your raw data file in RemLogic. Choose the menu option ‘File -> Export -> Generic data’ (the first option in the Export submenu).
 
 When the Export Data Wizard appears, browse through the selected electrodes to export and make sure that only the unfiltered channels are selected for exporting. That is, ensure that any channel that lists filter settings (HC = xx, LC = xx) in the shown column is unselected (greyed out), and that all channels without applied filters are selected (shown in black).
 
