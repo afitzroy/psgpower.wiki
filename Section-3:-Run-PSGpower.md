@@ -2,11 +2,13 @@
 
 Always start your work session by ensuring you have the most up-to-date version of PSGpower. PSGpower is in active development, so using the most up-to-date version will ensure you have the most recent bug fixes and features. 
 
-When PSGpower is up-to-date, open MATLAB and navigate to your local PSGpower folder using either the Current Folder pane or the Address bar (red arrows in Fig X). To launch PSGpower, you can either right-click “PSGpower_GUI.mlapp” in the Current Folder pane (highlighted in grey in Fig X) and choose Run from the pop-up context menu, or type PSGpower_GUI at the command prompt (the >> prompt in the Command Window pane) and hit Enter.
+When PSGpower is up-to-date, open MATLAB and navigate to your local PSGpower folder using either the Current Folder pane or the Address bar (red arrows in Fig 1). To launch PSGpower, you can either right-click “PSGpower_GUI.mlapp” in the Current Folder pane (highlighted in grey in Fig 1) and choose Run from the pop-up context menu, or type PSGpower_GUI at the command prompt (the >> prompt in the Command Window pane) and hit Enter.
 
 **Add PSGpower to the MATLAB path (optional):** Click the ‘Set Path’ button under the Home toolbar tab in MATLAB. Click the ‘Add Folder…’ button, then navigate to your PSGpower directory and click ‘Select Folder’. Click ‘Save’ in the Set Path window to avoid having to take this step every time you launch MATLAB. Type PSGpower_GUI at the MATLAB command prompt, and press enter. If the path was edited correctly, PSGpower will open.
 
 ![image](https://user-images.githubusercontent.com/6626048/171438426-e97437ae-e1ca-49ff-a30c-2ba370cb23dd.png)
+
+Figure 1 - MATLAB prior to launching PSGpower
 
 # Step 1: Select your experiment and files
 
@@ -16,8 +18,10 @@ If you have previously saved PSGpower run settings using the ‘Export PSGpower 
 
 ![image](https://user-images.githubusercontent.com/6626048/171054025-a902f3ca-450e-44d4-aa7e-7013e68bc114.png)
 
+Figure 2 - PSGpower when first launched
+
 ## Experiment name
-Many experiments conducted prior to Spring 2020 (i.e., pre-COVID) have settings for preprocessing and other experimental details hardcoded into PSGpower by Ahren. If you are analyzing data from one of these experiments you should choose it from the “Experiment name:” drop-down list (red arrow in Fig X). This will use Ahren’s code for preprocessing and experiment-/equipment-specific settings. Note that Ahren’s preprocessing code is transparent and readable in the /Settings Files/SomNeuroLab2020_Preproc_Settings.txt file distributed with PSGpower, if you want to review existing experiment-specific processing steps.
+Many experiments conducted prior to Spring 2020 (i.e., pre-COVID) have settings for preprocessing and other experimental details hardcoded into PSGpower. If you are analyzing data from one of these experiments you should choose it from the “Experiment name:” drop-down list (red arrow in Fig 2). This will use Ahren’s code for preprocessing and experiment-/equipment-specific settings. Note that Ahren’s preprocessing code is transparent and readable in the /Settings Files/SomNeuroLab2020_Preproc_Settings.txt file distributed with PSGpower, if you want to review existing experiment-specific processing steps.
 
 For any experiment not listed in the drop-down list, as of Spring 2020 you can choose the “Custom” experiment option. If you choose the “Custom” option, you can create a custom preprocessing text file (loaded in Step 4) if there are channel operations or other manipulations you want to perform on your data. For example, adding in a flat channel to represent the recording reference electrode. The custom preprocessing text file is imported as raw MATLAB code and evaluated by PSGpower at runtime, so it can contain any data manipulation you want to perform.
 
