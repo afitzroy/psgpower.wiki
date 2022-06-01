@@ -104,7 +104,7 @@ _**Figure 8 - Step 2**_
 
 When you choose a module from the drop-down list, it causes the module-specific Parameters tab to appear, along with the Step 3 (Initial frequency band) and Step 4 (Optional settings) panels. When you change your module selection in Step 2, it updates default settings in Steps 2 and 3.
 
-![image](https://user-images.githubusercontent.com/6626048/171055525-8e65f500-8d85-40ce-a050-a655c3ec9bf9.png)
+![image](https://user-images.githubusercontent.com/6626048/171500056-37028f7b-5176-40c4-b95b-852f986c2397.png)
 
 _**Figure 9 - Fully populated PSGpower window**_
 
