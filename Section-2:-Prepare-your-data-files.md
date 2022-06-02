@@ -10,7 +10,7 @@ PSGpower can process EEG recordings from a number of systems, and you can notate
 
 # If TWin (![image](https://user-images.githubusercontent.com/6626048/171051035-a0555845-bc1d-47f0-879a-d4a20a96aa76.png)) was used:
 
-## Prepare a clean, referential version of each PSG file for exporting
+## Prepare a clean, referential version of each PSG recording for exporting
 ### Open the recording in TWin
 ### Make the recording “referential” (i.e., remove any recording montages, show the data as they came into the amplifier [referenced only to the REF electrode])
 1.	Open the Review Properties dialog
