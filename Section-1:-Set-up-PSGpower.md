@@ -1,7 +1,7 @@
 # Download necessary external software
 
 ## MATLAB
-Download MATLAB v2018a onto the computer you are using if you do not already have it. PSGpower_GUI is a MATLAB AppDesigner app, and therefore requires MATLAB v2018a or later to run. Because PSGpower is developed using v2018a, that is the recommended MATLAB version to use. 
+Download MATLAB v2018a onto the computer you are using if you do not already have it. PSGpower is a MATLAB AppDesigner app, and therefore requires MATLAB v2018a or later to run. Because PSGpower is developed using v2018a, that is the recommended MATLAB version to use. 
 
 You may be able to use newer versions, as AppDesigner apps are supposed to be forward compatible, but some MATLAB users have reported issues with forward compatibility of other AppDesigner software, so proceed with caution. Additionally, The Mathworks has a tendency to change things in new MATLAB versions in a way that breaks existing code, so if you choose to use a newer version than v2018a you may run into unanticipated issues.
 
