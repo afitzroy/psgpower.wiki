@@ -1,6 +1,6 @@
 # Preparing your data
 
-To use PSGpower, all of your EEG and stage notation data **must be stored in the same folder**, and all files for a single participant **must have exactly the same file name except for the extension** (e.g., {PSG101-2.vmrk, PSG101-2.vhdr, PSG101-2.eeg, PSG101-2.mat} for a single BrainVision participant scored in Hume). 
+To use PSGpower, all of your EEG and stage notation data **must be stored in the same folder**, and all files for a single recording **must have exactly the same file name except for the extension** (e.g., {PSG101-2.vmrk, PSG101-2.vhdr, PSG101-2.eeg, PSG101-2.mat} for a single BrainVision recording scored in Hume). 
 
 _SNL users: The recommended approach is to create a folder on the IALS server (i.e., /SNL/{YourExperiment}/Data), and to copy/move the raw EEG and stage notation files for each subject into that folder._
 
