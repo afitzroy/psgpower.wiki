@@ -38,7 +38,7 @@ Open EEGLAB, then choose the ‘File -> Manage EEGLAB extensions -> Data process
 # Download and install PSGpower
 
 ## Install Git
-Install a Git client for your operating system. If you have never used Git before, "[GitHub Desktop](https://desktop.github.com/)" or “[Sourcetree](https://www.sourcetreeapp.com/)” would be recommended clients to start with. However, any Git client you are comfortable with will work fine.
+Install a Git client for your operating system. If you have never used Git before, [GitHub Desktop](https://desktop.github.com/) or [Sourcetree](https://www.sourcetreeapp.com/) would be recommended clients to start with. However, any Git client you are comfortable with will work fine.
 
 ## Install PSGpower
 Clone the PSGpower repository from https://github.com/afitzroy/psgpower to an easy-to-find local folder (e.g., /Documents/PSGpower/). Add that folder to your MATLAB path.
